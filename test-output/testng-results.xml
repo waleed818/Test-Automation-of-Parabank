@@ -1,21 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="2" total="4" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-28T13:26:48 EET" name="Default suite" finished-at="2025-09-28T13:26:52 EET" duration-ms="3810">
+  <suite started-at="2025-10-01T23:54:09 EET" name="Default suite" finished-at="2025-10-01T23:54:15 EET" duration-ms="6097">
     <groups>
     </groups>
-    <test started-at="2025-09-28T13:26:48 EET" name="Default test" finished-at="2025-09-28T13:26:52 EET" duration-ms="3810">
+    <test started-at="2025-10-01T23:54:09 EET" name="Default test" finished-at="2025-10-01T23:54:15 EET" duration-ms="6097">
       <class name="Parabankk.testcases">
-        <test-method is-config="true" signature="geturl()[pri:0, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-09-28T13:26:48 EET" name="geturl" finished-at="2025-09-28T13:26:49 EET" duration-ms="1684" status="PASS">
+        <test-method is-config="true" signature="geturl()[pri:0, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-10-01T23:54:09 EET" name="geturl" finished-at="2025-10-01T23:54:11 EET" duration-ms="1688" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- geturl -->
-        <test-method signature="login()[pri:3, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-09-28T13:26:49 EET" name="login" finished-at="2025-09-28T13:26:51 EET" duration-ms="1197" status="PASS">
+        <test-method signature="Register()[pri:1, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-10-01T23:54:11 EET" name="Register" finished-at="2025-10-01T23:54:13 EET" duration-ms="1748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Register -->
+        <test-method signature="logout()[pri:2, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-10-01T23:54:13 EET" name="logout" finished-at="2025-10-01T23:54:13 EET" duration-ms="707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method signature="login()[pri:3, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-10-01T23:54:13 EET" name="login" finished-at="2025-10-01T23:54:14 EET" duration-ms="1151" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- login -->
-        <test-method signature="opennewaccount()[pri:4, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-09-28T13:26:51 EET" name="opennewaccount" finished-at="2025-09-28T13:26:52 EET" duration-ms="887" status="PASS">
+        <test-method signature="opennewaccount()[pri:4, instance:Parabankk.testcases@2f48b3d2]" started-at="2025-10-01T23:54:14 EET" name="opennewaccount" finished-at="2025-10-01T23:54:15 EET" duration-ms="754" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- opennewaccount -->

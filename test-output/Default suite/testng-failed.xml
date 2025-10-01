@@ -5,8 +5,8 @@
     <classes>
       <class name="Parabankk.testcases">
         <methods>
+          <include name="opennewaccount"/>
           <include name="geturl"/>
-          <include name="login"/>
         </methods>
       </class> <!-- Parabankk.testcases -->
     </classes>

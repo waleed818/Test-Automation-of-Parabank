@@ -30,7 +30,7 @@ public class testcases extends data{
 	
 	
 	
-	@Test(priority = 1,enabled = false)
+	@Test(priority = 1,enabled = true)
 	
 	public void Register () throws InterruptedException {
 		
@@ -84,7 +84,7 @@ public class testcases extends data{
 	}
 	
 	
-	@Test (priority = 2,enabled = false)
+	@Test (priority = 2,enabled = true)
 	
 	public void logout () {
 		
